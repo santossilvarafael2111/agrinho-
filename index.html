@@ -1,0 +1,51 @@
+<div id="game-container">
+  <header>
+    <h1>AgroForte: Futuro Sustentável</h1>
+    <p>Cultive com inteligência. Equilibre lucro e ecologia!</p>
+  </header>
+
+  <section id="dashboard">
+    <div class="stat-card">Moedas: $<span id="money">100</span></div>
+    <div class="stat-card">Sustentabilidade: <span id="eco-score">50</span>%</div>
+    <div class="stat-card">Dia: <span id="day-count">1</span></div>
+  </section>
+
+  <main>
+    <div id="farm-grid">
+      <div class="plot" onclick="interactPlot(0)">
+        <div class="crop-status">Vazio</div>
+        <div class="water-bar"><div class="water-level"></div></div>
+      </div>
+      <div class="plot" onclick="interactPlot(1)">
+        <div class="crop-status">Vazio</div>
+        <div class="water-bar"><div class="water-level"></div></div>
+      </div>
+      <div class="plot" onclick="interactPlot(2)">
+        <div class="crop-status">Vazio</div>
+        <div class="water-bar"><div class="water-level"></div></div>
+      </div>
+      <div class="plot" onclick="interactPlot(3)">
+        <div class="crop-status">Vazio</div>
+        <div class="water-bar"><div class="water-level"></div></div>
+      </div>
+    </div>
+
+    <aside id="controls">
+      <h3>Ações do Fazendeiro</h3>
+      <button class="btn" onclick="setTool('plant')">🌱 Plantar Soja Sustentável ($10)</button>
+      <button class="btn" onclick="setTool('water')">💧 Irrigar Gota a Gota</button>
+      <button class="btn" onclick="setTool('harvest')">🚜 Colher</button>
+      
+      <h3>Investimentos Verdes</h3>
+      <button class="btn upgrade-btn" onclick="buyUpgrade('solar')">☀️ Painel Solar ($50) <br><small>+Eco por dia</small></button>
+      <button class="btn upgrade-btn" onclick="buyUpgrade('bio')">🪱 Biofertilizante ($40) <br><small>Crescimento rápido</small></button>
+    </aside>
+  </main>
+
+  <div id="log-panel">
+    <h3>Relatório de Campo:</h3>
+    <ul id="logs">
+      <li>Bem-vindo à sua fazenda do futuro! Escolha "Plantar" e clique em um lote.</li>
+    </ul>
+  </div>
+</div>
